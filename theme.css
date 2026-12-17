@@ -1,0 +1,31 @@
+:root { --ink: #405b70; --muted: #8299ab; --gold: #a8c0d0; --pink: #9bcbe8; }
+body { background: #eef7fc; }
+.page { background: radial-gradient(ellipse at 12% 35%, rgba(196,226,245,.5), transparent 32%), radial-gradient(ellipse at 88% 40%, rgba(212,235,248,.65), transparent 30%), radial-gradient(ellipse at 50% 100%, rgba(225,242,252,.8), transparent 50%), #f5faff; }
+.topbar { border-color: rgba(133,174,201,.2); }
+.brand { color: #567993; }.brand-flower, .topbar-note span, .footer-heart { color: #86b5d2; }
+.topbar-note, .footer { color: #8ca5b5; }
+.page-turn-frame { background: #f5faff; box-shadow: -12px 0 30px rgba(68,111,142,.12); }
+.cake-bubble { border-color: rgba(140,193,224,.7); box-shadow: 0 0 12px rgba(138,196,230,.38), inset 0 0 10px rgba(255,255,255,.5); }
+.cake-link:hover .cake-bubble { box-shadow: 0 0 16px rgba(138,196,230,.6), inset 0 0 10px rgba(255,255,255,.5); }
+.cake-link:focus-visible { outline-color: #609bc0; }
+.cake-sparkles span, .cake-sparkles span:last-child, .cake-burst::before, .cake-burst::after { color: #9fbfd2; }
+.cake-burst { border-color: #b6d9eb; }
+.celebration-card { background: #fff; box-shadow: 0 18px 45px rgba(70,119,153,.13); }
+.celebration-card::before { background-image: radial-gradient(#c0d9e7 .55px, transparent .7px); }
+.celebration-frame { border-color: rgba(141,181,207,.55); }
+.celebration-frame::after { border-color: rgba(141,181,207,.24); }
+.details-eyebrow, .event-details dt { color: #809fb3; }
+.invited-script { color: #7cafcf; }
+.celebration-message h1, .event-details dd { color: #405b70; }
+.invitation-quote { color: #839bac; }
+.details-divider, .details-sparkle { color: #a0becf; }.details-divider span { background: #c4dbe8; }
+.candle-instruction { color: #6d9fbd; animation-name: blue-text-glow; }
+.candle-control:focus-visible { outline-color: #609bc0; }
+.event-details div { border-color: rgba(147,184,207,.3); }
+.heart, .heart-two, .twinkle, .flower-float, .leaf-float { color: #a0c7dd; }
+.petal, .petal-two { background: #c6e4f4; }
+.bubble-float { border-color: rgba(142,190,218,.55); }
+.glow { background: radial-gradient(circle, rgba(198,229,247,.7), transparent 70%); }
+.page-next { border-color: #bdd9e8; background: #eff8fd; color: #678da5; }
+.page-next:hover { background: #e2f2fa; }
+@keyframes blue-text-glow { 0%,100% { text-shadow: 0 0 2px rgba(124,182,214,.15); } 50% { text-shadow: 0 0 8px rgba(124,182,214,.6); } }

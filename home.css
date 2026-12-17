@@ -1,0 +1,70 @@
+.home-page { height: 100svh; min-height: 100svh; overflow: hidden; }
+.home-scene { position: relative; isolation: isolate; flex: 1; min-height: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 8px 18px; }
+.home-intro { text-align: center; z-index: 1; flex: none; }
+.home-eyebrow { display: flex; align-items: center; justify-content: center; gap: 10px; margin: 0 0 5px; color: #7699b4; font-size: 9px; font-weight: 700; letter-spacing: .22em; }
+.home-eyebrow span { width: 24px; height: 1px; background: #b6d1e2; }
+.home-intro h1 { font-size: clamp(26px, 3.2vw, 40px); color: #365875; }
+.home-intro h1 em { color: #75b2d8; }
+.home-intro > p:last-child { margin: 5px 0 clamp(8px, 1.6svh, 15px); color: #809cb0; font: italic 13px "Playfair Display", Georgia, serif; }
+.opening-stage { position: relative; flex: none; width: min(390px, 84vw, max(165px, (100svh - 260px) * .81)); aspect-ratio: 390 / 470; container-type: inline-size; border: 1px solid rgba(255,255,255,.9); background: linear-gradient(150deg, rgba(255,255,255,.79), rgba(226,243,253,.64)); box-shadow: 0 22px 65px rgba(78,133,170,.15), inset 0 0 40px rgba(255,255,255,.55); }
+.stage-frame, .home-card-frame { position: absolute; inset: 14px; border: 1px solid rgba(141,181,207,.38); pointer-events: none; }
+.stage-frame::after, .home-card-frame::after { content: ""; position: absolute; inset: 5px; border: 1px solid rgba(170,200,219,.26); }
+.stage-caption { position: absolute; top: 8%; left: 0; width: 100%; text-align: center; color: #8daabd; font-size: clamp(6px, 2cqw, 8px); font-weight: 700; letter-spacing: .2em; }
+.stage-caption span { display: block; margin-top: 6px; color: #91b9d1; font-size: 16px; }
+.balloon-scene { position: absolute; inset: 0; display: grid; place-items: center; }
+.balloon-scene[hidden] { display: none; }
+.balloon-float { width: 70%; animation: balloon-float 4s ease-in-out infinite; }
+.balloon-button { position: relative; display: block; width: 100%; padding: 0; border: 0; background: transparent; cursor: pointer; touch-action: manipulation; }
+.balloon-button:focus-visible { outline: 2px solid #5997c0; outline-offset: 4px; border-radius: 48%; }
+.balloon-art { display: block; position: relative; width: 100%; height: auto; overflow: visible; filter: drop-shadow(0 13px 10px rgba(75,139,184,.18)); }
+.balloon-hint { position: absolute; inset: 7% 9% 29%; border: 1px solid rgba(255,255,255,.85); border-radius: 50%; box-shadow: 0 0 20px rgba(148,205,238,.5), inset 0 0 15px rgba(255,255,255,.5); animation: balloon-pulse 3s ease-in-out infinite; pointer-events: none; }
+.is-popping .balloon-float { animation: none; }
+.is-popping .balloon-art, .is-popping .balloon-hint { animation: balloon-pop .85s cubic-bezier(.36, 0, .35, 1) forwards; }
+.is-popping .balloon-scene { animation: balloon-sequence 1.55s linear forwards; }
+.confetti { position: absolute; left: 50%; top: 46%; pointer-events: none; }
+.confetti i, .burst-star { position: absolute; opacity: 0; }
+.confetti i { width: 7px; height: 11px; border-radius: 2px; background: #8bc7ea; }
+.confetti i:nth-child(3n) { background: #fff; box-shadow: 0 0 2px #a5c4d6; }
+.confetti i:nth-child(3n + 1) { background: #b6cbd9; }
+.confetti i:nth-child(even) { width: 6px; height: 6px; border-radius: 50%; }
+.burst-star { color: #fff; font-size: 21px; text-shadow: 0 0 9px #8ac6e8; }
+.burst-one { --x:-77px; --y:-60px; --r:40deg; }
+.burst-two { --x:83px; --y:-70px; --r:-40deg; }
+.burst-three { --x:55px; --y:49px; --r:60deg; font-size: 14px; }
+.is-popping .confetti i, .is-popping .burst-star { animation: confetti-burst 1.05s cubic-bezier(.17,.7,.25,1) .38s both; }
+@keyframes balloon-float { 50% { transform: translate3d(0,-9px,0) rotate(1deg); } }
+@keyframes balloon-pulse { 0%,100% { opacity: .35; transform: scale(.94); } 50% { opacity: .85; transform: scale(1.06); } }
+@keyframes balloon-pop { 0% { opacity: 1; transform: scale(1); } 22% { transform: scale(.96,1.04); } 48% { opacity: 1; transform: scale(1.1,.94); } 100% { opacity: 0; transform: scale(1.18); } }
+@keyframes balloon-sequence { from { opacity: 1; } to { opacity: 1; } }
+@keyframes confetti-burst { 0% { opacity: 0; transform: translate3d(0,0,0) scale(.3); } 18% { opacity: 1; } 80% { opacity: .85; } 100% { opacity: 0; transform: translate3d(var(--x),var(--y),0) rotate(var(--r)) scale(.8); } }
+.home-card { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 8%; background: linear-gradient(145deg,#fff 0%,#f0f9ff 100%); opacity: 0; visibility: hidden; transform: translateY(12px) scale(.97); box-shadow: 0 18px 45px rgba(70,119,153,.12); }
+.is-revealed .home-card { visibility: visible; opacity: 1; transform: none; transition: opacity .8s ease, transform .8s cubic-bezier(.22,1,.36,1); }
+.home-card-eyebrow, .home-card-footer { color: #819fb3; font-size: min(8px, 2.5cqw); font-weight: 700; letter-spacing: .19em; }
+.home-card-eyebrow { margin: 0 0 3cqw; }
+.home-name { color: #75aace; font: min(17cqw, 58px)/1 "Great Vibes", cursive; margin: 0 0 -1cqw; }
+.home-card h2 { margin: 0; color: #365875; font: 400 min(11cqw, 39px) "Playfair Display", Georgia, serif; letter-spacing: .04em; }
+.home-divider { display: flex; align-items: center; gap: 9px; margin: 2cqw 0 0; color: #9abbd1; font-size: 10px; }
+.home-divider span { width: 28px; height: 1px; background: #c8dfe9; }
+.home-message { margin: 2cqw 0 0; color: #839cad; font: italic min(3.2cqw, 12px) "Playfair Display", Georgia, serif; }
+.home-card .cake-link { width: 54%; }
+.home-card-footer { margin: 0; font-size: min(7px, 2cqw); }
+.card-star { position: absolute; color: #a7c7da; }
+.card-star-top { top: 9%; right: 11%; font-size: 23px; }
+.card-star-bottom { bottom: 10%; left: 11%; font-size: 14px; }
+.home-bottom { position: relative; z-index: 1; flex: none; display: flex; flex-direction: column; align-items: center; min-height: 40px; }
+.home-bottom p { margin: 9px 0 3px; color: #88a6bb; font-size: 8px; font-weight: 700; letter-spacing: .2em; }
+.home-bottom .replay { color: #5c8daf; border-color: #b5d1e2; }
+.home-star { position: absolute; z-index: -1; color: #9abfd5; animation: float 5s ease-in-out infinite; }
+.star-one { left: 19%; top: 28%; font-size: 16px; }.star-two { right: 21%; top: 36%; font-size: 25px; animation-delay: -2s; }
+.star-three { left: 25%; bottom: 22%; font-size: 11px; animation-delay: -1s; }.star-four { right: 17%; bottom: 23%; font-size: 19px; animation-delay: -3s; }
+.home-cloud { position: absolute; z-index: -2; width: min(30vw, 300px); height: 70px; border-radius: 50%; background: rgba(255,255,255,.7); filter: blur(25px); pointer-events: none; }
+.cloud-one { top: 28%; left: 5%; }.cloud-two { bottom: 18%; right: 4%; }
+@media (min-width: 601px) and (max-height: 500px) {
+  .home-scene { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr auto auto 1fr; }
+  .home-intro { grid-column: 1; grid-row: 2; }
+  .opening-stage { grid-column: 2; grid-row: 1 / 5; justify-self: center; width: min(40vw, 260px, (100svh - 80px) * .83); }
+  .home-bottom { grid-column: 1; grid-row: 3; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .balloon-float, .balloon-hint { animation: none; }
+}

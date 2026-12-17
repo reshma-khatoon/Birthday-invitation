@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eaf5fc">
+  <title>Deepanshu's Birthday | A little celebration</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="theme.css">
+  <link rel="stylesheet" href="home.css">
+  <script src="script.js" defer></script>
+  <script src="page-transition.js" defer></script>
+</head>
+<body>
+  <div class="page home-page">
+    <header class="topbar">
+      <a class="brand" href="index.html"><span class="brand-flower">✦</span> THE BIRTHDAY EDIT</a>
+      <span class="topbar-note">A LITTLE SOMETHING SPECIAL <span>✦</span></span>
+    </header>
+    <main class="home-scene">
+      <div class="home-cloud cloud-one" aria-hidden="true"></div>
+      <div class="home-cloud cloud-two" aria-hidden="true"></div>
+      <span class="home-star star-one" aria-hidden="true">✦</span>
+      <span class="home-star star-two" aria-hidden="true">✧</span>
+      <span class="home-star star-three" aria-hidden="true">✦</span>
+      <span class="home-star star-four" aria-hidden="true">✧</span>
+
+      <div class="home-intro">
+        <p class="home-eyebrow"><span></span> A LITTLE CELEBRATION <span></span></p>
+        <h1>A little magic <em>awaits.</em></h1>
+        <p>A sweet surprise for Deepanshu.</p>
+      </div>
+
+      <div class="opening-stage" id="opening-stage">
+        <div class="stage-frame" aria-hidden="true"></div>
+        <div class="stage-caption" aria-hidden="true">A LITTLE JOY, JUST FOR YOU <span>✧</span></div>
+        <div class="balloon-scene" id="balloon-scene">
+          <div class="balloon-float">
+            <button class="balloon-button" id="balloon" type="button" aria-label="Pop the balloon to reveal Deepanshu's birthday invitation" aria-controls="revealed-card">
+              <span class="balloon-hint" aria-hidden="true"></span>
+              <svg class="balloon-art" viewBox="0 0 220 310" aria-hidden="true">
+                <defs>
+                  <radialGradient id="balloon-fill" cx="30%" cy="20%" r="80%">
+                    <stop stop-color="#f8fdff"/><stop offset=".18" stop-color="#d5f1ff"/><stop offset=".55" stop-color="#9dd8f5"/><stop offset=".85" stop-color="#70b8e3"/><stop offset="1" stop-color="#5595ca"/>
+                  </radialGradient>
+                  <linearGradient id="balloon-ribbon" x1="0" x2="1"><stop stop-color="#b6cbda"/><stop offset=".45" stop-color="#fff"/><stop offset="1" stop-color="#b2c9db"/></linearGradient>
+                </defs>
+                <path d="M110 196c-3 28 20 24 11 47s-5 38 7 52" fill="none" stroke="#a9c5d9" stroke-width="2"/>
+                <path d="M110 196c-1 26 19 24 10 46s-4 38 8 53" fill="none" stroke="url(#balloon-ribbon)" stroke-width="1.5"/>
+                <path d="M105 182l-5 13q10 6 20 0l-6-13z" fill="#8bc6eb"/>
+                <path d="M110 14c-53 0-84 37-84 83 0 48 36 88 84 93 48-5 84-45 84-93 0-46-31-83-84-83z" fill="url(#balloon-fill)"/>
+                <path d="M55 77c5-23 23-39 44-44" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" opacity=".75"/>
+                <ellipse cx="57" cy="96" rx="4" ry="9" fill="#fff" opacity=".58"/>
+                <path d="M159 58c20 27 17 64 1 87" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".28"/>
+              </svg>
+            </button>
+          </div>
+          <div class="confetti" aria-hidden="true">
+            <i style="--x:-115px;--y:-86px;--r:-110deg"></i><i style="--x:-79px;--y:-122px;--r:90deg"></i>
+            <i style="--x:-28px;--y:-142px;--r:-80deg"></i><i style="--x:41px;--y:-132px;--r:120deg"></i>
+            <i style="--x:98px;--y:-96px;--r:-140deg"></i><i style="--x:135px;--y:-28px;--r:100deg"></i>
+            <i style="--x:120px;--y:43px;--r:-95deg"></i><i style="--x:70px;--y:80px;--r:130deg"></i>
+            <i style="--x:9px;--y:105px;--r:-120deg"></i><i style="--x:-62px;--y:84px;--r:85deg"></i>
+            <i style="--x:-118px;--y:45px;--r:120deg"></i><i style="--x:-138px;--y:-19px;--r:-100deg"></i>
+            <span class="burst-star burst-one">✦</span><span class="burst-star burst-two">✧</span><span class="burst-star burst-three">✦</span>
+          </div>
+        </div>
+        <article class="home-card" id="revealed-card" aria-hidden="true" inert>
+          <div class="home-card-frame" aria-hidden="true"></div>
+          <span class="card-star card-star-top" aria-hidden="true">✧</span>
+          <span class="card-star card-star-bottom" aria-hidden="true">✦</span>
+          <p class="home-card-eyebrow">A LITTLE CELEBRATION FOR</p>
+          <p class="home-name">Deepanshu's</p>
+          <h2>Birthday</h2>
+          <div class="home-divider" aria-hidden="true"><span></span> ✦ <span></span></div>
+          <p class="home-message">A day as wonderful and special as you.</p>
+          <a class="cake-link" href="invitation.html" data-page-turn aria-label="Open Deepanshu's birthday invitation">
+            <svg class="cake" viewBox="0 0 240 180" role="img" aria-label="A blue and white birthday cake with three candles">
+              <defs>
+                <linearGradient id="home-cake" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#d8efff"/><stop offset="1" stop-color="#9acdea"/></linearGradient>
+                <linearGradient id="home-stand" x1="0" x2="1"><stop stop-color="#9fbacc"/><stop offset=".5" stop-color="#fff"/><stop offset="1" stop-color="#9bb6cb"/></linearGradient>
+              </defs>
+              <ellipse cx="120" cy="164" rx="91" ry="7" fill="#aec9d9" opacity=".25"/>
+              <path d="M56 143h128l-5 8H61zM113 150h14l4 10h-22z" fill="url(#home-stand)"/><ellipse cx="120" cy="161" rx="30" ry="3" fill="url(#home-stand)"/>
+              <rect x="68" y="81" width="104" height="62" rx="8" fill="url(#home-cake)"/>
+              <path d="M68 100c7 0 6 8 13 8s6-8 13-8 6 8 13 8 6-8 13-8 6 8 13 8 6-8 13-8 6 8 13 8 6-8 13-8V89c0-7-6-12-13-12H81c-7 0-13 5-13 12z" fill="#fff"/>
+              <path d="M70 127q50 11 100 0" fill="none" stroke="#fff" stroke-width="2" opacity=".8"/>
+              <g fill="#78afd2"><circle cx="87" cy="119" r="2"/><circle cx="105" cy="120" r="2"/><circle cx="123" cy="120" r="2"/><circle cx="141" cy="120" r="2"/><circle cx="159" cy="119" r="2"/></g>
+              <g stroke="#86b7d5" stroke-width="5" stroke-linecap="round"><path d="M96 78V57"/><path d="M120 78V51"/><path d="M144 78V57"/></g>
+              <g fill="#e7c787"><path d="M96 52c-5-5 0-9 0-11 0 3 5 6 0 11z"/><path d="M120 46c-5-5 0-9 0-11 0 3 5 6 0 11z"/><path d="M144 52c-5-5 0-9 0-11 0 3 5 6 0 11z"/></g>
+              <path d="M120 120l3 6 6 2-6 2-3 6-3-6-6-2 6-2z" fill="#edf8ff"/>
+            </svg>
+            <span class="cake-bubble" aria-hidden="true"></span>
+            <span class="cake-sparkles" aria-hidden="true"><span>✦</span><span>✧</span></span>
+            <span class="cake-burst" aria-hidden="true"></span>
+          </a>
+          <p class="home-card-footer">HERE'S TO A LITTLE EXTRA MAGIC <span>✦</span></p>
+        </article>
+      </div>
+      <div class="home-bottom">
+        <p id="status-text" aria-live="polite">A LITTLE MAGIC IS IN THE AIR</p>
+        <button class="replay" id="replay" type="button" hidden>Relive the magic <span>↻</span></button>
+      </div>
+    </main>
+    <footer class="footer"><span>MADE FOR A MOMENT WORTH CELEBRATING</span><span>WITH LOVE <span class="footer-heart">✧</span></span></footer>
+  </div>
+</body>
+</html>
